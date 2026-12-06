@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DataForm.MainPage">
+
+    <StackLayout Padding="20" Spacing="15">
+        <Entry x:Name="nameEntry" Placeholder="Name"></Entry>
+        <Entry x:Name="lastnameEntry" Placeholder="LastName"></Entry>
+        <Entry x:Name="emailEntry" Placeholder="Email"></Entry>
+        <Entry x:Name="phoneEntry" Placeholder="Phone"></Entry>
+        <Entry x:Name="addressEntry" Placeholder="Address"></Entry>
+
+        <Picker x:Name="gradePicker" Title="Select Letter Grade">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>A</x:String>
+                    <x:String>B</x:String>
+                    <x:String>C</x:String>
+                    <x:String>D</x:String>
+                    <x:String>F</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Button x:Name="Save" Text="Save" Clicked="Save_Clicked" HorizontalOptions="CenterAndExpand"></Button>
+        <Label x:Name="Lbl1" Text=""></Label>
+    </StackLayout>
+
+
+</ContentPage>
