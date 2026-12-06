@@ -5,6 +5,7 @@
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platforms-Android%20%7C%20iOS%20%7C%20Windows%20%7C%20macOS-lightgrey)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A cross-platform **student registration form** built with **.NET MAUI**. You enter a student's details, pick a letter grade, and the app saves the record to a local **SQLite** database on the device.
 
@@ -180,3 +181,9 @@ Tested by hand on a **Pixel 7 emulator (Android 16, API 36, x86_64)**:
 | **Course** | CIT223: Mobile Application Development |
 | **Topic** | Building a data-entry form and saving records to SQLite with .NET MAUI |
 | **Author** | [Gakbo](https://github.com/Gakbo) |
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
